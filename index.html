@@ -2,542 +2,356 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Alemayehu Birihanu's developer portfolio, skills, and projects.">
-  <title>Alemayehu Birihanu | Developer Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alemayehu Birihanu - Software Engineering student and web development learner.">
+
+    <title>Alemayehu Birihanu | Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.16.0/devicon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
-<!-- Navigation --> 
- <header class="header"> 
-  <nav class="navbar container">
-     <!-- Logo -->
-       <a href="#home" class="logo"> Alemayehu<span>.</span> </a>
-        <!-- Mobile Menu Button --> 
-         <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links"> <span></span> <span></span> <span></span> </button>
-          <!-- Navigation Links --> 
-           <ul class="nav-links" id="nav-links">
-                <li> <a href="#home" class="nav-link active">🏠 Home</a> 
-                </li> <li> <a href="#about" class="nav-link">👤 About Me</a>
-                </li> <li> <a href="#skills" class="nav-link">💡 Skills</a> </li> 
-                <li> <a href="#projects" class="nav-link">📁 Projects</a> </li> 
-                <li> <a href="#education" class="nav-link">🎓 Education</a> </li> 
-                <li> <a href="#certificates" class="nav-link">🏆 Certificates</a> </li>
-                <li> <a href="#experience" class="nav-link">💼 Experience</a> </li> 
-                <li> <a href="#services" class="nav-link">🛠 Services</a> </li> 
-                <li> <a href="#testimonials" class="nav-link">⭐ Testimonials</a> </li> 
-                <li> <a href="#achievements" class="nav-link">🎯 Achievements</a> </li> 
-                 <li> <a href="#contact" class="nav-link">📧 Contact</a> </li>
-         <!-- Theme Toggle --> 
-              <li> <button class="theme-toggle" id="theme-toggle" aria-label="Switch color theme"> 🌙 </button></li>
-           </ul>
-    </nav> 
- </header>
+<main class="container">
 
-  <main>
-    <!-- Hero Section -->
-    <section class="hero section" id="home">
-      <div class="container hero-content">
+    <!-- ABOUT AND SKILLS -->
+    <aside class="panel about-panel">
 
-        <div class="hero-text">
-          <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
-          <p class="intro">Hello, I'm</p>
-          <h1>Alemayehu <span>Birihanu</span></h1>
+        <section id="about">
+            <span class="eyebrow"> ABOUT ME</span>
+            <h2>About Me</h2>
 
-          <h2>I'm a <span id="typing-text">Software Engineering Student</span></h2>
-
-          <p class="hero-description">
-            I am a Software Engineering student passionate about
-            building modern, responsive, and user-friendly web
-            applications. I am continuously learning and turning
-            ideas into practical digital solutions.
-          </p>
-
-          <div class="hero-buttons">
-            <a href="#projects" class="btn btn-primary">View My Work ↗</a>
-            <a href="#contact" class="btn btn-outline">Contact Me</a>
-          </div>
-
-          <div class="social-links">
-            <a href="https://github.com/AlexNexora10"
-               target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            <a href="https://www.linkedin.com/"
-               target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-              </div>
-        </div>
-
-        <div class="hero-image">
-          <div class="image-glow"></div>
-          <img src="alex-profile.jpg"
-               alt="Portrait of Alemayehu Birihanu"
-               onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
-          <div class="image-placeholder" aria-label="Profile photo placeholder">
-            <span>AB</span>
-          </div>
-          <div class="floating-card">
-            <span class="status-dot"></span>
-            Learning. Building. Growing.
-          </div>
-        </div>
-
-      </div>
-      <a href="#about" class="scroll-down">Scroll to explore ↓</a>
-    </section>
-
-    <!-- About Section -->
-    <section class="section" id="about">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">GET TO KNOW ME</p>
-          <h2>About <span>Me</span></h2>
-          <p>A little about my journey and goals.</p>
-        </div>
-
-        <div class="about-grid">
-          <div class="about-card">
-            <div class="about-icon">🎓</div>
-            <h3>My Background</h3>
             <p>
-              I am a Software Engineering student at Wollo University,
-              Kombolcha Institute of Technology. I enjoy learning how
-              technology works and solving problems through software.
-            </p>
-          </div>
-
-          <div class="about-card">
-            <div class="about-icon">💻</div>
-            <h3>What I Do</h3>
-            <p>
-              I build websites using HTML and CSS while developing
-              my JavaScript skills. My goal is to create accessible,
-              responsive, and useful web applications.
-            </p>
-          </div>
-
-          <div class="about-card">
-            <div class="about-icon">🚀</div>
-            <h3>My Vision</h3>
-            <p>
-              I aim to become a skilled Full-Stack Developer, work
-              with clients around the world, and eventually build
-              impactful digital products through Nexora.
-            </p>
-          </div>
-        </div>
-
-        <div class="about-summary">
-          <div><strong>2029</strong><span>Expected Graduation</span></div>
-          <div><strong>Web</strong><span>Current Focus</span></div>
-          <div><strong>∞</strong><span>Learning Mindset</span></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="section section-alt" id="skills">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">MY TECHNICAL TOOLKIT</p>
-          <h2>Skills & <span>Technologies</span></h2>
-          <p>Technologies I use or am currently learning.</p>
-        </div>
-
-        <div class="skills-grid">
-          <article class="skill-card">
-            <span class="skill-symbol html-symbol">5</span>
-            <h3>HTML5</h3>
-            <p>Semantic page structure</p>
-            <span class="skill-status">Finished</span>
-          </article>
-
-          <article class="skill-card">
-            <span class="skill-symbol css-symbol">3</span>
-            <h3>CSS3</h3>
-            <p>Responsive layouts and styling</p>
-            <span class="skill-status">Finished</span>
-          </article>
-
-          <article class="skill-card">
-            <span class="skill-symbol js-symbol">JS</span>
-            <h3>JavaScript</h3>
-            <p>Interactive web experiences</p>
-            <span class="skill-status">Learning</span>
-          </article>
-
-          <article class="skill-card">
-            <span class="skill-symbol git-symbol">⌘</span>
-            <h3>Git & GitHub</h3>
-            <p>Version control and repositories</p>
-            <span class="skill-status">Learning</span>
-          </article>
-
-          <article class="skill-card">
-            <span class="skill-symbol php-symbol">PHP</span>
-            <h3>PHP</h3>
-            <p>Server-side development</p>
-            <span class="skill-status">Future focus</span>
-          </article>
-
-          <article class="skill-card">
-            <span class="skill-symbol sql-symbol">DB</span>
-            <h3>SQL</h3>
-            <p>Relational databases</p>
-            <span class="skill-status">Future focus</span>
-          </article>
-        </div>
-
-        <p class="skills-note">
-          Note: These labels describe my current learning journey,
-          not professional certifications or verified proficiency levels.
-        </p>
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">WHAT I'M BUILDING</p>
-          <h2>Featured <span>Projects</span></h2>
-          <p>Selected practice projects and development ideas.</p>
-        </div>
-
-        <div class="project-filters" role="group" aria-label="Filter projects">
-          <button class="filter-btn active" data-filter="all">All</button>
-          <button class="filter-btn" data-filter="web">Web Design</button>
-          <button class="filter-btn" data-filter="system">Systems</button>
-          <button class="filter-btn" data-filter="idea">Ideas</button>
-        </div>
-
-        <div class="projects-grid">
-
-          <article class="project-card" data-category="web">
-            <div class="project-visual visual-one">
-              <span class="project-number">01</span>
-              <span class="project-emoji">🌐</span>
-              <span class="visual-label">BUSINESS WEBSITE</span>
-            </div>
-            <div class="project-info">
-              <p class="project-type">WEB DESIGN</p>
-              <h3>Bright Business</h3>
-              <p>
-                A business website concept featuring services,
-                project showcases, and a contact section.
-              </p>
-              <div class="tech-tags">
-                <span>HTML</span><span>CSS</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/AlexNexora10"
-                   target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                <span class="project-status">Practice project</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="system">
-            <div class="project-visual visual-two">
-              <span class="project-number">02</span>
-              <span class="project-emoji">📚</span>
-              <span class="visual-label">MANAGEMENT SYSTEM</span>
-            </div>
-            <div class="project-info">
-              <p class="project-type">WEB APPLICATION</p>
-              <h3>Library Management System</h3>
-              <p>
-                A learning project planned around book registration,
-                searching, borrowing, returns, and member records.
-              </p>
-              <div class="tech-tags">
-                <span>HTML</span><span>CSS</span><span>JavaScript</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/alex10577030"
-                   target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                <span class="project-status">In development</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card" data-category="idea">
-            <div class="project-visual visual-three">
-              <span class="project-number">03</span>
-              <span class="project-emoji">✨</span>
-              <span class="visual-label">FUTURE PRODUCT</span>
-            </div>
-            <div class="project-info">
-              <p class="project-type">PRODUCT CONCEPT</p>
-              <h3>Nexora</h3>
-              <p>
-                A long-term social platform concept focused on
-                helping people connect and share content.
-              </p>
-              <div class="tech-tags">
-                <span>Planning</span><span>Web</span><span>Mobile</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/alex10577030"
-                   target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                <span class="project-status">Future idea</span>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-
-<!-- Education Section -->
-<section class="section section-alt" id="education">
-  <div class="container">
-    <div class="section-heading">
-      <p class="eyebrow">MY ACADEMIC JOURNEY</p>
-      <h2>My <span>Education</span></h2>
-      <p>My educational background and learning journey.</p>
-    </div>
-
-    <article class="about-card">
-      <div class="about-icon">🎓</div>
-      <h3>Wollo University</h3>
-      <p>Kombolcha Institute of Technology</p>
-      <p>BSc in Software Engineering</p>
-      <p>Expected Graduation: 2029</p>
-    </article>
-  </div>
-</section>
-
-<!-- Certificates Section -->
-<section class="section" id="certificates">
-  <div class="container">
-    <div class="section-heading">
-      <p class="eyebrow">LEARNING AND GROWTH</p>
-      <h2>My <span>Certificates</span></h2>
-      <p>Courses and certifications I have completed.</p>
-    </div>
-
-    <div class="about-grid">
-      <article class="about-card">
-        <div class="about-icon">🏆</div>
-        <h3>AI Fundamentals</h3>
-        <p>5 Million Ethiopian Coders Program</p>
-        <p>Artificial Intelligence Fundamentals.</p>
-       <a href="My Certificate.pdf"
-      download="AI-Fundamentals-Certificate.pdf"
-      class="download-btn" > Download Certificate </a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- Experience Section -->
-<section class="section section-alt" id="experience">
-  <div class="container">
-    <div class="section-heading">
-      <p class="eyebrow">MY PRACTICAL JOURNEY</p>
-      <h2>My <span>Experience</span></h2>
-      <p>My journey of learning, practicing, and building projects.</p>
-    </div>
-
-    <div class="about-grid">
-      <article class="about-card">
-        <div class="about-icon">💻</div>
-        <h3>Frontend Development</h3>
-        <p>Practicing HTML5, CSS3, responsive design,
-          and website layouts through personal projects.</p>
-      </article>
-
-      <article class="about-card">
-        <div class="about-icon">🛠️</div>
-        <h3>Project Development</h3>
-        <p>Building portfolio and practice projects
-          to strengthen my software development skills.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- Services Section -->
-<section class="section" id="services">
-  <div class="container">
-    <div class="section-heading">
-      <p class="eyebrow">HOW I CAN HELP</p>
-      <h2>My <span>Services</span></h2>
-      <p>Areas I am developing skills in.</p>
-    </div>
-
-    <div class="about-grid">
-      <article class="about-card">
-        <div class="about-icon">🌐</div>
-        <h3>Website Development</h3>
-        <p>Creating simple, responsive websites with HTML and CSS.</p>
-      </article>
-
-      <article class="about-card">
-        <div class="about-icon">📱</div>
-        <h3>Responsive Design</h3>
-        <p>Practicing layouts for mobile, tablet, and desktop screens.</p>
-      </article>
-
-      <article class="about-card">
-        <div class="about-icon">🎨</div>
-        <h3>Website UI Design</h3>
-        <p>Organizing page layouts and creating clear user interfaces.</p>
-      </article>
-    </div>
-    <p class="skills-note">
-      These are developing skills, not claims of professional service experience.
-    </p>
-  </div>
-</section>
-
-<!-- Testimonials Section -->
-<section class="section section-alt" id="testimonials">
-  <div class="container">
-    <div class="section-heading">
-      <p class="eyebrow">FEEDBACK AND COLLABORATION</p>
-      <h2>Testimonials</h2>
-      <p>Feedback from people I work and learn with.</p>
-    </div>
-
-    <article class="about-card">
-      <div class="about-icon">💬</div>
-      <h3>Testimonials Coming Soon</h3>
-      <p>
-        As I complete more projects and collaborate with others,
-        I will add genuine feedback here.
-      </p>
-    </article>
-  </div>
-</section>
-
-<!-- Achievements Section -->
-<section class="section" id="achievements">
-  <div class="container">
-    <div class="section-heading">
-      <p class="eyebrow">MILESTONES</p>
-      <h2>My <span>Achievements</span></h2>
-      <p>Milestones in my learning and development journey.</p>
-    </div>
-
-    <div class="about-grid">
-      <article class="about-card">
-        <div class="about-icon">📘</div>
-        <h3>Software Engineering</h3>
-        <p>Continuing university studies in Software Engineering.</p>
-      </article>
-
-      <article class="about-card">
-        <div class="about-icon">🌐</div>
-        <h3>Portfolio Development</h3>
-        <p>Building a personal portfolio to present my skills and projects.</p>
-      </article>
-
-      <article class="about-card">
-        <div class="about-icon">🚀</div>
-        <h3>Continuous Learning</h3>
-        <p>Working toward becoming a Full-Stack Developer.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-
-    <!-- Contact Section -->
-    <section class="section section-alt" id="contact">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">LET'S CONNECT</p>
-          <h2>Get In <span>Touch</span></h2>
-          <p>Have a project idea or want to connect? Send me a message.</p>
-        </div>
-
-        <div class="contact-grid">
-          <div class="contact-info">
-            <h3>Let's build something useful.</h3>
-            <p>
-              I welcome collaboration, learning opportunities,
-              feedback, and conversations about web development.
+                I'm Alemayehu Birihanu, a Software Engineering student
+                interested in web development and technology.
             </p>
 
-            <div class="contact-item">
-              <span>✉️</span>
-              <div><strong>Email</strong>
-                <p>alemayehubirihanu13@gmail.com</p>
-              </div>
+            <p>
+                I enjoy learning new skills, solving problems and
+                building useful digital experiences.
+            </p>
+        </section>
+
+        <section id="skills">
+            <span class="eyebrow"> MY SKILLS</span>
+            <h2>Technical Skills</h2>
+
+            <div class="skill">
+                <div class="skill-heading">
+                    <span><i class="devicon-html5-plain colored"></i> HTML</span>
+                    <span>100%</span>
+                </div>
+                <div class="progress"><span style="width:100%"></span></div>
             </div>
 
-            <div class="contact-item">
-              <span>💻</span>
-              <div><strong>GitHub</strong>
-                <p>https://github.com/AlexNexora10</p>
-              </div>
+            <div class="skill">
+                <div class="skill-heading">
+                    <span><i class="devicon-css3-plain colored"></i> CSS</span>
+                    <span>100%</span>
+                </div>
+                <div class="progress"><span style="width:100%"></span></div>
             </div>
 
-            <div class="contact-item">
-              <span>📍</span>
-              <div><strong>Location</strong>
-                <p>Kombolcha, Ethiopia</p>
-              </div>
-            </div>
-          </div>
-
-          <form class="contact-form" id="contact-form">
-            <div class="form-row">
-              <div class="form-group">
-                <label for="name">Your Name</label>
-                <input type="text" id="name" name="name"
-                  placeholder="Enter your name" required minlength="2">
-              </div>
-
-              <div class="form-group">
-                <label for="email">Your Email</label>
-                <input type="email" id="email" name="email"
-                  placeholder="you@example.com" required>
-              </div>
+            <div class="skill">
+                <div class="skill-heading">
+                    <span><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+                    <span>70%</span>
+                </div>
+                <div class="progress"><span style="width:70%"></span></div>
             </div>
 
-            <div class="form-group">
-              <label for="subject">Subject</label>
-              <input type="text" id="subject" name="subject"
-                placeholder="What is your message about?" required>
+            <div class="skill">
+                <div class="skill-heading">
+                    <span><i class="devicon-github-original"></i> Git &amp; GitHub</span>
+                    <span>100%</span>
+                </div>
+                <div class="progress"><span style="width:100%"></span></div>
             </div>
 
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="5"
-                placeholder="Write your message here..." required minlength="10"></textarea>
+            <div class="tags">
+                <span>Responsive Design</span>
+                <span>Problem Solving</span>
+                <span>UI Design</span>
             </div>
+        </section>
 
-            <button type="submit" class="btn btn-primary submit-btn">
-              Send Message ↗
+    </aside>
+
+
+    <!-- MAIN HERO -->
+    <section class="panel main-panel" id="home">
+
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="#home" class="logo">Alex<span>.</span></a>
+
+            <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch to light mode">
+                ☀️
             </button>
 
-            <p id="form-status" class="form-status" role="status"
-               aria-live="polite"></p>
-          </form>
+            <button id="menuToggle" class="menu-toggle" type="button"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
+        <div class="hero">
+
+            <span class="availability">● Learning and building every day</span>
+
+            <div class="hero-avatar">
+                <img src="profile.png" alt="Alemayehu Birihanu" class="profile-photo">
+            </div>
+
+            <p class="eyebrow">HELLO, I'M</p>
+
+            <h1>Alemayehu <span>Birihanu</span></h1>
+
+            <h3>I'm a <span id="typing">Software Engineering Student</span></h3>
+
+            <p class="hero-text">
+                I create responsive websites and explore modern web technologies.
+                I'm focused on improving my skills through learning and practical projects.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#projects" class="button primary">View My Work</a>
+                <a href="#contact" class="button secondary">Contact Me</a>
+            </div>
+
+            <div class="social-links">
+
+                <a href="https://github.com/alex10577030" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github"></i> GitHub
+                </a>
+
+                <a href="https://t.me/Alexbirihanu16" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-telegram"></i> Telegram
+                </a>
+
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-linkedin"></i> LinkedIn
+                </a>
+
+                <a href="https://www.instagram.com/alex.211990" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+
+                <a href="https://www.facebook.com/alexbirihanu22" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-facebook"></i> Facebook
+                </a>
+
+            </div>
+
         </div>
-      </div>
+
     </section>
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-<script src="script.js"></script>
-</body>
 
-  </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-content">
-      <a href="#home" class="logo">Alemayehu<span>.</span></a>
-      <p>Designed & built by Alemayehu Birihanu.</p>
-      <p>© <span id="year"></span> All rights reserved.</p>
-    </div>
-  </footer>
+    <!-- SERVICES AND CONTACT -->
+    <aside class="panel right-panel">
 
-  <button id="back-to-top" class="back-to-top"
-    aria-label="Back to top">↑</button>
+        <section id="services">
+            <span class="eyebrow">WHAT I DO</span>
+            <h2>My Interests</h2>
+
+            <article class="service">
+                <span>01</span>
+                <div>
+                    <h3>Web Development</h3>
+                    <p>Building responsive websites with modern web technologies.</p>
+                </div>
+            </article>
+
+            <article class="service">
+                <span>02</span>
+                <div>
+                    <h3>UI Design</h3>
+                    <p>Creating simple and user-friendly interfaces.</p>
+                </div>
+            </article>
+
+            <article class="service">
+                <span>03</span>
+                <div>
+                    <h3>Problem Solving</h3>
+                    <p>Practicing logical thinking through coding challenges.</p>
+                </div>
+            </article>
+        </section>
+
+
+        <section id="contact" class="contact-section">
+
+            <span class="eyebrow">04 / GET IN TOUCH</span>
+            <h2>Contact Me</h2>
+
+            <p>Have an idea or want to collaborate? Send me a message.</p>
+
+            <form id="contactForm" novalidate>
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your full name"
+                    minlength="3" maxlength="50" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                    placeholder="example@gmail.com"
+                    maxlength="100" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message"
+                    rows="5" placeholder="Write your message..."
+                    minlength="10" maxlength="1000" required></textarea>
+
+                <small id="charCount">0 / 1000 characters</small>
+
+                <button type="submit" class="button primary">Send Message</button>
+
+                <p id="formStatus" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </aside>
+
+
+    <!-- EDUCATION, CERTIFICATES AND PROJECTS -->
+    <section class="panel bottom-panel">
+
+        <section id="education">
+
+            <span class="eyebrow">05 / MY JOURNEY</span>
+            <h2>Education &amp; Certifications</h2>
+
+            <article class="timeline-item">
+                <span>01</span>
+                <div>
+                    <h3>Wollo University</h3>
+                    <p>Software Engineering</p>
+                    <small>2024 – Present</small>
+                </div>
+            </article>
+
+            <article class="timeline-item">
+                <span>02</span>
+                <div>
+                    <h3>5 Million Ethiopian Coders</h3>
+                    <p>Artificial Intelligence Fundamentals</p>
+
+                    <div class="certificate-actions">
+                        <a href="AI-Fundamentals.pdf" target="_blank" rel="noopener noreferrer" class="certificate-link">
+                            <i class="fa-regular fa-eye"></i> View Certificate
+                        </a>
+                        <a href="AI-Fundamentals.pdf" download class="certificate-link">
+                            <i class="fa-solid fa-download"></i> Download
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="timeline-item">
+                <span>03</span>
+                <div>
+                    <h3>Global Chapters – Ethiopia</h3>
+                    <p>Android Fundamentals 2</p>
+
+                    <div class="certificate-actions">
+                        <a href="Android Fundamentals.pdf" target="_blank" rel="noopener noreferrer" class="certificate-link">
+                            <i class="fa-regular fa-eye"></i> View Certificate
+                        </a>
+                        <a href="Android Fundamentals.pdf" download class="certificate-link">
+                            <i class="fa-solid fa-download"></i> Download
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+        <section id="projects">
+
+            <span class="eyebrow">06 / MY WORK</span>
+            <h2>Featured Projects</h2>
+
+            <article class="project">
+                <div class="project-heading">
+                    <h3>Nexora</h3>
+                    <small>In Progress</small>
+                </div>
+
+                <p>
+                    A social media web application with posts,
+                    likes, comments and interactive features.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="https://github.com/AlexNexora10" target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+            </article>
+
+            <article class="project">
+                <div class="project-heading">
+                    <h3>Bright Business</h3>
+                    <small>Practice Project</small>
+                </div>
+
+                <p>
+                    A business website concept for presenting
+                    digital services and projects.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Responsive</span>
+                </div>
+
+                <a href="https://github.com/AlexNexora10" target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+            </article>
+
+        </section>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© <span id="year"></span> Alemayehu Birihanu</p>
+        <p>Designed and built by Alex.</p>
+    </footer>
+
+</main>
 
 </body>
 </html>
